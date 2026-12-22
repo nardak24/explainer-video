@@ -1,0 +1,56 @@
+{
+  "id": "macmave-3d-mystery-golden",
+  "station": "04-documentary",
+  "stationTitleEn": "Investigations, Scams & True Crime",
+  "stationTitleZh": "起底调查、塌房与真实悬案",
+  "titleEn": "Noir 3D Golden-Hour Scene",
+  "titleZh": "电影级黄金时刻三维场景",
+  "taglineEn": "The same maquette world as the night mystery, lit by a low warm sun: long shadows, amber haze, a gold path on the water.",
+  "taglineZh": "与暗夜悬疑相同的模型世界，换成低垂暖阳：长影、琥珀雾气、水面金色光路。",
+  "palette": [
+    "#1C1A24",
+    "#2E3E62",
+    "#5A4636",
+    "#4A4A52",
+    "#C8763A",
+    "#F7A25A",
+    "#FFEBC2",
+    "#E5CF99"
+  ],
+  "bgm": "docu_drone",
+  "bestForEn": [
+    "Late-afternoon reconstructions",
+    "Stand-offs and sieges at dusk",
+    "Arrivals and departures"
+  ],
+  "bestForZh": [
+    "傍晚现场还原",
+    "黄昏对峙与围困",
+    "抵达与离去"
+  ],
+  "demoTitleEn": "The Second Light",
+  "demoTitleZh": "第二道光",
+  "duration": 24,
+  "fps": 30,
+  "supports": [
+    "16:9",
+    "9:16"
+  ],
+  "tech": [
+    "Three.js",
+    "Procedural terrain and aircraft",
+    "Depth-aware volumetric searchlight",
+    "Rippling lake reflections"
+  ],
+  "benchmarkChannel": {
+    "name": "Mac Mave Studios",
+    "handle": "@MacMaveStudios",
+    "url": "https://www.youtube.com/@MacMaveStudios",
+    "subscribers": 173000,
+    "subscribersDisplay": "173K",
+    "referenceVideo": "https://www.youtube.com/watch?v=0SfTiXy6QKg",
+    "referenceTitle": "The Pentyrch UFO Incident  - Full 3D CGI Animation"
+  },
+  "order": 53,
+  "variantOf": "macmave-3d-mystery"
+}
