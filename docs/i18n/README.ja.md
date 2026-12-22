@@ -135,23 +135,6 @@ Vox、Kurzgesagt、Fern、3Blue1Brown、LEMMiNO、Branch Education などのス�
 
 ---
 
-<!-- project-sponsor:start -->
-<a id="project-sponsor"></a>
-
-#### スポンサー · [このプロジェクトを支援する ↗](https://telegram.me/CrazyKaomei)
-
-<table>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>実写風映像、AIプレゼンター、商品広告が必要ですか？参考動画やアイデアを Renoise AI に入れるだけで、世界の主要動画AIモデルを1つの契約で利用でき、長尺ワンカットも一貫したキャラクターで生成できます。</p><p>Cutting Room が無音カット・字幕・効果音を数分で自動編集。Web・アプリ・Claude Code / Codex（MCP）に対応し、1080p 動画は秒単価 $0.033〜。</p><p>🔥 <strong>Advanced 年間プランが期間限定 79% OFF — 1日 $1.40 未満、新規会員は人気モデルが無制限生成。</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">無制限生成 + 79% OFF を解除&nbsp;→</a></p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=explainer"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
-<td><p>OpenSpeaker はクリエイターや AI エージェント向けの高コスパなマルチプロバイダー AI 音声・オーディオ API です。単一の統合 API または MCP サーバー（Claude Code / Codex / Cursor 対応）から ElevenLabs、MiniMax、Fish Audio、Vbee、Edge の音声ライブラリを利用でき、SRT 字幕のタイムスタンプ同期も標準搭載しています。</p><p>月額サブスク不要の従量課金制で、<strong>$5 で 1,000,000 クレジットから利用可能</strong>。<a href="https://openspeaker.ai/?r=403259&amp;s=explainer">OpenSpeaker を始める&nbsp;→</a></p></td>
-</tr>
-</table>
-
-<!-- project-sponsor:end -->
 
 ---
 

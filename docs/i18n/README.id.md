@@ -135,23 +135,6 @@ Estetika visual 3D dan motion graphics khas channel explainer terbesar di YouTub
 
 ---
 
-<!-- project-sponsor:start -->
-<a id="project-sponsor"></a>
-
-#### Sponsor · [Dukung proyek ini ↗](https://telegram.me/CrazyKaomei)
-
-<table>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-renoise"></a><a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/renoise.png" alt="Renoise" width="64"><br><strong>Renoise</strong></a></td>
-<td><p>Rekaman realistis, presenter AI, atau iklan produk? Masukkan referensi atau ide ke Renoise AI: model video AI papan atas dalam satu langganan dengan karakter yang konsisten.</p><p>Cutting Room mengedit takarir dan suara secara otomatis dalam hitungan menit di Web, seluler, atau Claude Code / Codex via MCP — video 1080p mulai $0,033/detik.</p><p>🔥 <strong>Paket tahunan Advanced diskon 79% untuk waktu terbatas — di bawah $1,40/hari, model populer tanpa batas untuk anggota baru.</strong> <a href="https://renoise.ai/?utm_medium=github&amp;utm_source=explainer-video-chen-202612">Buka Unlimited + Diskon 79%&nbsp;→</a></p></td>
-</tr>
-<tr>
-<td width="140" align="center" valign="middle"><a id="sponsor-openspeaker"></a><a href="https://openspeaker.ai/?r=403259&amp;s=explainer"><img src="https://doorlessai.github.io/explainer-video/readme/sponsors/openspeaker.png" alt="OpenSpeaker" width="64"><br><strong>OpenSpeaker</strong></a></td>
-<td><p>OpenSpeaker adalah API sulih suara &amp; audio AI multipenyedia yang terjangkau untuk kreator dan agen AI — akses suara ElevenLabs, MiniMax, Fish Audio, Vbee, dan Edge melalui satu API terpadu atau server MCP (Claude Code / Codex / Cursor), lengkap dengan penyelarasan takarir SRT bawaan.</p><p>Bayar sesuai pemakaian tanpa langganan bulanan — <strong>mulai dari $5 untuk 1,000,000 kredit</strong>. <a href="https://openspeaker.ai/?r=403259&amp;s=explainer">Mulai dengan OpenSpeaker&nbsp;→</a></p></td>
-</tr>
-</table>
-
-<!-- project-sponsor:end -->
 
 ---
 
